@@ -1,0 +1,30 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=common.css>
+<style>
+body{background:#fff}
+.top{position:absolute;left:0;top:0;width:638px;height:250px;background:linear-gradient(160deg,var(--navy2),var(--navy));}
+.top:after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:var(--cyan2)}
+.logo{position:absolute;left:44px;top:42px;width:96px;height:96px}
+.brand{position:absolute;left:158px;top:58px}
+.brand .word{font-size:37px;line-height:1.05;white-space:nowrap}
+.brand .sub{margin-top:8px;font-size:17px;letter-spacing:3px;color:#9fb3c8;font-weight:600;text-transform:uppercase}
+.photo{position:absolute;left:149px;top:150px;width:340px;height:420px;border-radius:22px;background:#e9eef4;border:8px solid #fff;box-shadow:0 0 0 4px var(--cyan2);overflow:hidden}
+.photo.ph:before{content:"";position:absolute;left:50%;top:70px;width:120px;height:120px;margin-left:-60px;border-radius:50%;background:#c3cedb}
+.photo.ph:after{content:"";position:absolute;left:50%;top:214px;width:230px;height:200px;margin-left:-115px;border-radius:115px 115px 0 0;background:#c3cedb}
+.name{position:absolute;left:30px;right:30px;top:604px;text-align:center;font-size:50px;font-weight:800;color:var(--ink);line-height:1.05}
+.role{position:absolute;left:30px;right:30px;top:672px;text-align:center}
+.role span{display:inline-block;background:var(--green);color:#fff;font-weight:800;font-size:26px;letter-spacing:5px;text-transform:uppercase;padding:9px 30px;border-radius:999px}
+.meta{position:absolute;left:30px;right:30px;top:752px;text-align:center;font-size:24px;color:var(--mut);line-height:1.5}
+.meta b{color:var(--ink)}
+.bar{position:absolute;left:0;right:0;bottom:0;height:120px;background:var(--navy)}
+.bar:before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:var(--cyan2)}
+.bar .u{position:absolute;left:0;right:0;top:36px;text-align:center;color:#cfe3f3;font-size:26px;letter-spacing:1.5px}
+.bar .u b{color:#fff}
+</style>
+<div class=top></div>
+<img class=logo src=emblem.png>
+<div class=brand><div class="word"><span class=t>Tava</span><span class=o>One</span><span class=s>//</span><span class=e>Education</span></div><div class=sub>Amateur radio &middot; STEM</div></div>
+<div class="photo ph" id=ph></div>
+<div class=name id=nm>Firstname Lastname</div>
+<div class=role><span id=rl>Student</span></div>
+<div class="meta mono" id=mt><b>ID</b> TE-000000 &nbsp;&middot;&nbsp; <b>Issued</b> 2026</div>
+<div class=bar><div class="u mono"><b>tavaoneeducation.org</b></div></div>

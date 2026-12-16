@@ -1,0 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap');
+:root{--navy:#0b1426;--navy2:#0f1d36;--cyan:#1fa3d8;--cyan2:#00b4d8;--ink:#0f172a;--mut:#475569;--green:#047857;--amber:#fbbf24}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:638px;height:1012px;overflow:hidden}
+body{font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;position:relative}
+.mono{font-family:'JetBrains Mono',Consolas,monospace}
+.word{font-weight:800;letter-spacing:.2px}.word .t{color:#9fb3c8}.word .o{color:var(--cyan2)}.word .s{color:#e6eef7;margin:0 .12em}.word .e{color:var(--cyan2)}
